@@ -1,0 +1,27 @@
+{
+  "name": "diveysoft",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@11.7.0",
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @divey/web dev",
+    "api:dev": "pnpm --filter @divey/api dev",
+    "api:build": "pnpm --filter @divey/api build",
+    "api:start": "pnpm --filter @divey/api start",
+    "build": "pnpm --filter @divey/web build",
+    "lint": "pnpm --filter @divey/web lint",
+    "landing:dev": "pnpm --filter @divey/landing dev",
+    "landing:build": "pnpm --filter @divey/landing build",
+    "landing:lint": "pnpm --filter @divey/landing lint",
+    "supabase:init": "supabase init",
+    "supabase:start": "supabase start",
+    "supabase:stop": "supabase stop",
+    "supabase:status": "supabase status"
+  },
+  "devDependencies": {
+    "supabase": "2.109.0"
+  }
+}

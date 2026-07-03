@@ -1,0 +1,26 @@
+# dependencies
+node_modules/
+**/node_modules/
+
+# build output
+.next/
+out/
+build/
+dist/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+
+# local env
+.env
+.env.local
+.env*.local
+
+# tooling
+.DS_Store
+.vercel/
+.turbo/
+
+# Supabase local runtime
+supabase/.branches/
+supabase/.temp/
